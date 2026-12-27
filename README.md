@@ -10,7 +10,7 @@ The project demonstrates practical data cleaning and data quality improvement us
 
 ## Dataset Information
 
-- **Dataset:** [Messy E-Commerce Sales Dataset][https://www.kaggle.com/datasets/amruthayenikonda/dirty-dataset-to-practice-data-cleaning]
+- **Dataset:** (Messy E-Commerce Sales Dataset)[https://www.kaggle.com/datasets/amruthayenikonda/dirty-dataset-to-practice-data-cleaning]
 - **Original Records:** 103
 - **Total Columns:** 11
 - **Final Cleaned Records:** 98
